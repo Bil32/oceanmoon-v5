@@ -96,7 +96,11 @@
     e.preventDefault(); if (!form.reportValidity()) return;
     const status = $(".quote-status", form), btn = $("button[type=submit]", form);
     btn.disabled = true; status.textContent = "Sending…";
-    try { const r = await fetch(form.action, {method:"POST",body:new FormData(form)}); const data=await r.json(); if(!r.ok || !data.ok) throw new Error(data.message || "Unable to send"); status.textContent="Your request was accepted for email delivery. Thank you."; form.reset(); } catch(err) { status.textContent="Unable to send your request. Please try again or email business@oceanmoontrade.com. Local previews cannot send email."; } finally {btn.disabled=false;}
+    try {
+      const r = await fetch(form.action, {method:"POST", headers:{Accept:"application/json"}, body:new FormData(form)});
+      if (!r.ok) throw new Error("Submission failed");
+      status.textContent="Thank you. Your quotation request has been submitted."; form.reset();
+    } catch(err) { status.textContent="Unable to send your request. Please try again or email business@oceanmoontrade.com."; } finally {btn.disabled=false;}
   }));
   /* ---------- Footer year ---------- */
   const y = $("#year"); if (y) y.textContent = new Date().getFullYear();
