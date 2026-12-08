@@ -3,3 +3,19 @@
 #crushing [data-reveal],#spares [data-reveal],.om-equipment,.om-equipment .pcard,.v5-parts .pcard{opacity:1;transform:none;visibility:visible}
 .om-equipment .thumb>a{display:block;width:100%;height:100%}
 @media(max-width:900px){.om-equipment,.v5-parts{grid-template-columns:minmax(0,1fr)} .nav{overflow-y:auto;overscroll-behavior:contain} .om-filter label{min-width:0;flex-basis:100%}}
+/* V5.2: mobile catalogue and touch navigation */
+@media(max-width:1080px){
+ .nav{height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;align-items:stretch;justify-content:flex-start;}
+ .nav>ul,.nav>ul>li{flex-shrink:0;min-width:0;width:100%;}
+ .nav .mega,.nav .has-mega:hover .mega,.nav .has-mega:focus-within .mega{position:static;transform:none;opacity:1;visibility:visible;width:100%;transition:none;}
+ .nav .mega::before{display:none}.nav .mega a{align-items:center;min-width:0}.nav .mega .mi-t{overflow-wrap:anywhere}.nav .mega .v5-illustration{display:none}
+ .site-header .burger{position:relative;z-index:102;flex-shrink:0}
+ body.nav-open{overflow:hidden}
+}
+@media(max-width:900px){
+ #equipment .grid,#crushing .grid,#spares .grid,.om-equipment,.v5-parts{grid-template-columns:minmax(0,1fr);width:100%;}
+ #equipment [data-reveal],#crushing [data-reveal],#spares [data-reveal],#systems [data-reveal]{opacity:1!important;visibility:visible!important;transform:none!important;}
+ .om-equipment .pcard,.v5-parts .pcard{min-width:0;max-width:100%;}
+ .om-equipment .thumb,.v5-parts .thumb{height:auto;aspect-ratio:16/10;}
+ .om-filter label,.om-filter input,.om-filter select{min-width:0;max-width:100%;}
+}
