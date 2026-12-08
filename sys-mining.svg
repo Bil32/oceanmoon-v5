@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mining components">
+<defs>
+<linearGradient id="bgmn" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#063b52"/><stop offset="1" stop-color="#00293b"/>
+</linearGradient>
+<pattern id="dotmn" width="26" height="26" patternUnits="userSpaceOnUse">
+<circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" opacity="0.05"/>
+</pattern>
+</defs>
+<rect width="800" height="600" fill="url(#bgmn)"/>
+<rect width="800" height="600" fill="url(#dotmn)"/>
+<g fill="none" stroke="#16607e" stroke-opacity=".45" stroke-width="1.4">
+<path d="M0 430 Q 150 360 300 405 T 600 385 T 800 405"/>
+<path d="M0 470 Q 170 405 320 450 T 640 430 T 800 450"/>
+<path d="M0 512 Q 160 455 340 495 T 660 475 T 800 500"/>
+</g>
+<g stroke="#ff5a5f" stroke-width="3" fill="none">
+<circle cx="400" cy="280" r="90"/><circle cx="400" cy="280" r="38"/>
+<rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(0 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(30 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(60 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(90 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(120 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(150 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(180 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(210 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(240 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(270 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(300 400 280)" fill="#ff5a5f"/><rect x="394" y="162" width="12" height="26" rx="2" transform="rotate(330 400 280)" fill="#ff5a5f"/>
+</g>
+<g stroke="#ffffff" stroke-opacity=".7" stroke-width="2" fill="none">
+<circle cx="400" cy="280" r="60"/></g>
+<g stroke="#ffffff" stroke-opacity=".4" stroke-width="1.5">
+<path d="M120 440 h560 M120 470 h560 M120 500 h560"/></g>
+<g stroke="#ff5a5f" stroke-opacity=".5" stroke-width="2"><path d="M250 150 l30 30 M550 150 l-30 30"/></g>
+</svg>
