@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Aggregates processing">
+<defs>
+<linearGradient id="bgag" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#063b52"/><stop offset="1" stop-color="#00293b"/>
+</linearGradient>
+<pattern id="dotag" width="26" height="26" patternUnits="userSpaceOnUse">
+<circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" opacity="0.05"/>
+</pattern>
+</defs>
+<rect width="800" height="600" fill="url(#bgag)"/>
+<rect width="800" height="600" fill="url(#dotag)"/>
+<g fill="none" stroke="#16607e" stroke-opacity=".45" stroke-width="1.4">
+<path d="M0 430 Q 150 360 300 405 T 600 385 T 800 405"/>
+<path d="M0 470 Q 170 405 320 450 T 640 430 T 800 450"/>
+<path d="M0 512 Q 160 455 340 495 T 660 475 T 800 500"/>
+</g>
+<g stroke="#ff5a5f" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M180 430 l140 -190 140 190 z"/>
+<path d="M420 430 l110 -140 110 140 z"/></g>
+<g stroke="#ffffff" stroke-opacity=".55" stroke-width="2">
+<path d="M250 430 l70 -95 70 95 M480 430 l50 -70 50 70"/></g>
+<g fill="#ff5a5f" opacity=".65"><circle cx="200" cy="470" r="5"/><circle cx="245" cy="486" r="5"/><circle cx="290" cy="470" r="5"/><circle cx="335" cy="486" r="5"/><circle cx="380" cy="470" r="5"/><circle cx="425" cy="486" r="5"/><circle cx="470" cy="470" r="5"/><circle cx="515" cy="486" r="5"/><circle cx="560" cy="470" r="5"/></g>
+<g stroke="#ff5a5f" stroke-opacity=".5" stroke-width="2"><path d="M320 200 l0 -40 M300 175 l-24 -20 M340 175 l24 -20"/></g>
+</svg>
