@@ -19,7 +19,19 @@ a{color:#C42A32}a:hover{color:#9E1F26}
 input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid #E8474F;outline-offset:2px}
 @media (max-width:760px){.hide-sm{display:none !important}.hero-h{font-size:40px !important}.sec-h{font-size:32px !important}}
 @media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
-@media(max-width:760px){.mobile-nav{order:3;width:100%;gap:12px!important;margin:0!important;overflow-x:auto;flex-wrap:nowrap!important;white-space:nowrap} header>div{gap:10px!important} }
+ .phone-menu{display:none} 
+@media(max-width:1050px){
+ html{scroll-padding-top:76px}
+ header.nav>div{padding:10px 16px!important;gap:10px!important;flex-wrap:nowrap!important;justify-content:space-between}
+ header.nav .mobile-nav,header.nav .desktop-actions{display:none!important}
+ header.nav .phone-menu{display:block;margin-left:auto}
+ .phone-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;color:white;min-height:44px;padding:0 12px;border:1px solid #ffffff55;border-radius:9px;font-size:15px;font-weight:600}
+ .phone-menu summary::-webkit-details-marker{display:none}
+ .phone-menu-panel{position:absolute;top:100%;left:0;right:0;background:#0D2235;padding:10px 16px 18px;box-shadow:0 12px 20px #0003;max-height:calc(100dvh - 76px);overflow:auto}
+ .phone-menu-panel a{display:block;padding:12px 10px;font-size:16px;border-bottom:1px solid #ffffff20}
+ .phone-menu-panel a.phone-quote{background:#D7353D;border-radius:8px;text-align:center;margin-top:12px;color:white}
+ header.nav>a,header.nav>div>a{white-space:nowrap}
+}
 </style>
 </helmet>
 <div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Roboto, Arial, sans-serif; color: #0D2235; font-size: 17px; line-height: 1.5; overflow-x: clip" data-canvas-width="1440" data-canvas-height="7800" data-document-role="page" data-label="Ocean Moon — Home">
@@ -33,11 +45,12 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <nav aria-label="Main" class="mobile-nav" style="display: flex; gap: 24px; flex-wrap: wrap; font-size: 15px; margin-left: 8px">
 <a href="#equipment">Equipment</a><a href="#planner">Plant planner</a><a href="#parts">Spare parts</a><a href="#gallery">On site</a><a href="#how">How it works</a><a href="#contact">Contact</a>
 </nav>
-<div style="display: flex; gap: 10px; margin-left: auto; flex-wrap: wrap">
+<div class="desktop-actions" style="display: flex; gap: 10px; margin-left: auto; flex-wrap: wrap">
 <a class="btn" href="https://wa.me/971523807667" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid rgba(255,255,255,.28); border-radius: 999px; font-weight: 600; font-size: 15px">
 <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.6L3 21z"></path></svg>WhatsApp</a>
 <a class="btn" href="#quote" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #D7353D; color: #FFFFFF; border-radius: 999px; font-weight: 600; font-size: 15px">Get a quote</a>
 </div>
+<details class="phone-menu"><summary aria-label="Navigation menu"><span aria-hidden="true" style="font-size:22px;line-height:1">☰</span> Menu</summary><div class="phone-menu-panel"><a href="#equipment">Equipment</a><a href="#planner">Plant planner</a><a href="#parts">Spare parts</a><a href="#gallery">On site</a><a href="#how">How it works</a><a href="#contact">Contact</a><a href="https://wa.me/971523807667">WhatsApp</a><a class="phone-quote" href="#quote">Get a quote</a></div></details>
 </div>
 </header>
 
@@ -440,4 +453,4 @@ class Component extends DCLogic {
 </script>
 
 
-</body></html>
+<script>document.addEventListener('click',function(e){const menu=document.querySelector('.phone-menu[open]');if(menu && (e.target.closest('.phone-menu-panel a') || !menu.contains(e.target)))menu.removeAttribute('open');});document.addEventListener('keydown',function(e){if(e.key==='Escape'){const m=document.querySelector('.phone-menu[open]');if(m){m.removeAttribute('open');m.querySelector('summary').focus();}}});</script></body></html>
