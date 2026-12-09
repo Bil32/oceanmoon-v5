@@ -1,0 +1,1 @@
+V6 preview: extract all files, open index.html. Existing secondary pages retained from V5.5. Form uses existing Formspree endpoint; test online before publishing.
